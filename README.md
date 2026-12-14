@@ -50,29 +50,47 @@ The original RMStream application must already be installed and functional.
 
 ## Installation
 
-Download the following files from the Releases section:
+Download the desired files from the [Releases](../../releases/latest) section:
 
-- `rmstream-native.rcc`
-- `rmstream-native.qmd`
-- `rmstream-address.qmd`
+| File | Purpose | Required |
+|---|---|:---:|
+| `rmstream-native.rcc` | Shared streaming controller | Yes |
+| `rmstream-native.qmd` | Native interface integration | Yes |
+| `rmstream-address.qmd` | Streaming address indicator | No |
 
-Transfer them to:
+Transfer the files to:
 
 `/home/root/xovi/exthome/qt-resource-rebuilder/`
 
 Save any open documents, stop active streaming sessions and restart Xochitl.
 
+### Optional add-on: streaming addresses
+
+Installing `rmstream-address.qmd` enables the display of available streaming addresses beneath the brightness control in Quick Settings.
+
+This add-on is entirely optional. Native streaming controls remain fully functional without it. It can be installed or removed independently of the core modification, followed by a restart of Xochitl.
+
+
 ## Usage
 
 Open Quick Settings and press the native Screen Share button. Alternatively, select **Present with RMStream** from the document sharing menu.
 
-Whilst streaming is active, the available streaming addresses are displayed beneath the brightness control.
+If the optional address indicator is installed, the available streaming addresses are displayed beneath the brightness control whilst streaming is active.
 
-Open one of these addresses in a web browser on a connected device.
+Open a streaming address in a web browser on a connected device.
+
 
 ## Uninstallation
 
-Remove the three installed files from the Qt Resource Rebuilder directory and restart Xochitl.
+To remove RMStream Native completely, delete the following files from the Qt Resource Rebuilder directory:
+
+- `rmstream-native.rcc`
+- `rmstream-native.qmd`
+- `rmstream-address.qmd` (if installed)
+
+To remove only the optional address indicator, delete `rmstream-address.qmd`.
+
+Restart Xochitl to apply the changes.
 
 The original RMStream application and other XOVI modifications remain unaffected.
 
