@@ -1,0 +1,24 @@
+# macOS metadata
+.DS_Store
+
+# Emacs temporary files
+*~
+\#*\#
+.\#*
+
+# Development environment
+.venv/
+
+# Compiled resources
+*.rcc
+
+# Local backups
+*.v1*
+releases/
+
+# Proprietary resources
+xochitl
+qml/
+
+# Personal deployment script
+deploy.sh
