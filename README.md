@@ -24,7 +24,7 @@ RMStream Native allows users to start and stop screen streaming directly from th
 
 ### Document sharing menu
 
-![Document menu](screenshots/document-menu.png)
+![Document menu](screenshots/document-view.png)
 
 
 ## Compatibility
