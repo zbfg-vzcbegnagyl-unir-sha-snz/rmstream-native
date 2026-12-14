@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/qt/qml/RMStreamNative">
+        <file>qmldir</file>
+        <file>RMStreamController.qml</file>
+    </qresource>
+</RCC>

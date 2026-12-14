@@ -1,0 +1,2 @@
+module RMStreamNative
+singleton RMStreamController 1.0 RMStreamController.qml

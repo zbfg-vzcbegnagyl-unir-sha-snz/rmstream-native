@@ -1,0 +1,36 @@
+; RMStream native address indicator
+; reMarkable Paper Pro - 3.29.1.0
+
+AFFECT /qt/qml/xofm/modules/settings/qml/QuickSettingsWindow.qml
+
+    IMPORT RMStreamNative 1.0
+
+    TRAVERSE BaseView#root > Item > Background > ColumnLayout#_layout
+
+        LOCATE AFTER RowLayout#_columnRow
+
+        INSERT {
+            Text {
+                id: rmstreamAddressIndicator
+
+                visible: RMStreamController.running
+                         && RMStreamController.addresses.length > 0
+
+                text: RMStreamController.addressText
+
+                color: Values.colorBlack
+                font.pixelSize: 26
+                horizontalAlignment: Text.AlignHCenter
+
+                Layout.fillWidth: true
+                Layout.preferredWidth: 0
+                Layout.minimumWidth: 0
+                Layout.topMargin: ArkTokens.Style.variable.platform.spacing.large
+                Layout.leftMargin: ArkTokens.Style.variable.platform.padding.xlarge
+                Layout.rightMargin: ArkTokens.Style.variable.platform.padding.xlarge
+            }
+        }
+
+    END TRAVERSE
+
+END AFFECT

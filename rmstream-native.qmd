@@ -1,0 +1,54 @@
+; RMStream native integration
+; reMarkable Paper Pro - firmware 3.29.1.0
+
+AFFECT /qt/qml/xofm/modules/screenshare/qml/ScreenShareToggle.qml
+
+    IMPORT RMStreamNative 1.0
+
+    TRAVERSE QuickSettingsToggle#root
+
+        REPLACE selected WITH {
+            selected: RMStreamController.running
+        }
+
+        REPLACE onClicked WITH {
+            onClicked: {
+                RMStreamController.toggle();
+                root.windowNavigator.close(
+                    "settings/window/quicksettings"
+                );
+            }
+        }
+
+    END TRAVERSE
+
+END AFFECT
+
+
+AFFECT /qt/qml/xofm/modules/screenshare/qml/ScreenShareButton.qml
+
+    IMPORT RMStreamNative 1.0
+
+    TRAVERSE ToolbarTool#root
+
+        REPLACE label WITH {
+            label: RMStreamController.busy
+                ? (RMStreamController.state === "starting"
+                    ? "Starting RMStream..."
+                    : "Stopping RMStream...")
+                : (RMStreamController.running
+                    ? "Stop sharing your screen"
+                    : "Present with RMStream")
+        }
+
+        REPLACE implicitlySelected WITH {
+            implicitlySelected: RMStreamController.running
+        }
+
+        REPLACE onClicked WITH {
+            onClicked: RMStreamController.toggle()
+        }
+
+    END TRAVERSE
+
+END AFFECT
