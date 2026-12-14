@@ -94,10 +94,6 @@ Restart Xochitl to apply the changes.
 
 The original RMStream application and other XOVI modifications remain unaffected.
 
-## Security
-
-RMStream exposes the tablet's screen over the local network without authentication. Use streaming only on trusted networks.
-
 ## Known limitations
 
 - Compatibility with other firmware versions has not been established.
