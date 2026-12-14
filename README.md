@@ -17,7 +17,6 @@ Your mileage may vary. Use at your own risk.
 - Native document sharing menu integration.
 - Synchronised streaming state across native controls and AppLoad.
 - Automatic display of streaming addresses in Quick Settings.
-- Deduplication of network addresses.
 - Event-driven state synchronisation without continuous HTTP polling.
 - Reversible installation.
 - No modifications to the original Xochitl executable or RMStream backend.
