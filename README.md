@@ -4,6 +4,13 @@ Native integration of RMStream into the reMarkable Paper Pro interface using XOV
 
 RMStream Native allows users to start and stop screen streaming directly from the native reMarkable interface, without opening the RMStream application.
 
+## Disclaimer
+
+This is an LLM-assisted side project born out of personal inconvenience. It works on my device™.
+
+Your mileage may vary. Use at your own risk.
+
+
 ## Features
 
 - Native Quick Settings integration.
