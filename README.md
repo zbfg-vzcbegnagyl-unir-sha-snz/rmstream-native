@@ -15,6 +15,18 @@ RMStream Native allows users to start and stop screen streaming directly from th
 - Reversible installation.
 - No modifications to the original Xochitl executable or RMStream backend.
 
+
+## Screenshots
+
+| Streaming active | Streaming inactive |
+|:---:|:---:|
+| ![](screenshots/quick-settings-active.png) | ![](screenshots/quick-settings-idle.png) |
+
+### Document sharing menu
+
+![Document menu](screenshots/document-menu.png)
+
+
 ## Compatibility
 
 | Device | Firmware | Status |
